@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: demo-app
-        image: ghcr.io/bajenov-devops26/gitops-manifests:0aefaa0e9add0c5a0a32bdcfd6ce850f30cfe365
+        image: ghcr.io/bajenov-devops26/gitops-manifests:fd8029415235a3a17d48ddd8a93242e5ee9de494
         ports:
         - containerPort: 8080
