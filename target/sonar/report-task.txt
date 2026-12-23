@@ -1,0 +1,6 @@
+organization=bajenov-devops26
+projectKey=bajenov-devops26_gitops-manifests
+serverUrl=https://sonarcloud.io
+dashboardUrl=https://sonarcloud.io/dashboard?id=bajenov-devops26_gitops-manifests&branch=main
+ceTaskId=AaKkU0t3i1Iha8No1E4x
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AaKkU0t3i1Iha8No1E4x
